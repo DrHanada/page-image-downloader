@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Page Image Downloader",
+  "version": "1.0.0",
+  "description": "Save visible images from the current page in document order with sequential filenames.",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "Page Image Downloader",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon.svg",
+      "96": "icons/icon.svg"
+    }
+  },
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "page-images-sequential@example.com",
+      "strict_min_version": "128.0"
+    }
+  }
+}

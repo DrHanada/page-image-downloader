@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Image Downloader</title>
+  <style>
+    body {
+      width: 260px;
+      margin: 0;
+      padding: 14px;
+      color: #17364a;
+      background: #f7fbff;
+      font: 14px system-ui, sans-serif;
+    }
+    button {
+      width: 100%;
+      padding: 10px 12px;
+      border: 0;
+      border-radius: 8px;
+      color: white;
+      background: #16bce9;
+      font: inherit;
+      font-weight: 650;
+      cursor: pointer;
+    }
+    button:hover { background: #079acb; }
+    button:disabled { opacity: .6; cursor: wait; }
+    #status { min-height: 1.4em; margin: 10px 2px 0; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <button id="save" type="button">Save page images</button>
+  <div id="status" role="status" aria-live="polite"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
